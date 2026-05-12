@@ -6,7 +6,7 @@ Grok has native access to X/Twitter's full post index, so this works where scrap
 
 ## Setup
 
-1. Get a free Venice API key at [venice.ai/settings/api](https://venice.ai/settings/api)
+1. Get a Venice API key at [venice.ai/settings/api](https://venice.ai/settings/api) (requires a Venice account)
 2. Clone this repo:
 
 ```bash
